@@ -7,12 +7,13 @@ body {
 .container {
     display: grid;
     max-width: 100%;
-    min-height: 100vh;
-    margin: 1.5%; /*no margin bottom??*/
+    max-height: 100vh;
+    margin: 1.5%;
     gap: 2%;
     grid-template-columns: repeat(6, 1fr);
     grid-template-rows: repeat(12, 1fr);
-    box-sizing: border-box;
+    column-gap: 1%;
+    margin-bottom: 0%;
 }
 .box1 {
     background-color: #007F5F;
@@ -63,10 +64,19 @@ body {
     background-color: #9BC1BC;
     grid-area: 11/1/13/7;
     position: relative;
-    right: 2%;
-    width: 110%;
+    right: 1.6%;
+    /* min-width: 103.2%; */
+    min-width: 100%;
+    width: 100%;
+    margin-bottom: 0%;
+    padding-right: 3.1%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
 }
 h1 {
     font-size: 300%;
     margin-left: 1.7%;
+    width: 100%;
 }
